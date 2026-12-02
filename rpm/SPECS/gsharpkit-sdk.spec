@@ -5,7 +5,7 @@
 
 %define major_version 44
 %define minor_version 5
-%define sdk_version 400
+%define sdk_version 500
 
 %define linux_prefix /usr/lib/GSharpKit/sdk/%{major_version}
 %define ucrt64_prefix /usr/x86_64-w64-mingw32ucrt/sys-root/mingw/lib/GSharpKit/sdk/%{major_version}
@@ -38,7 +38,7 @@ Requires:               python
 Requires:               sudo
 
 BuildRequires:		dotnet-runtime-%{DOTNET_VERSION}
-BuildRequires:		GtkSharp >= 3.24.24.49
+BuildRequires:		GtkSharp >= 3.24.24.51
 
 %description
 Easy management of applications for Linux 64 bit
@@ -101,22 +101,22 @@ dotnet new console -f net%{DOTNET_VERSION}
 
 dotnet add package NLog --version 6.2.2
 
-dotnet add package System.Security.Cryptography.Xml --version 10.0.14
-dotnet add package System.Security.Cryptography.Pkcs --version 10.0.14
-dotnet add package System.Security.Cryptography.ProtectedData --version 10.0.14
-dotnet add package System.Configuration.ConfigurationManager --version 10.0.14
+dotnet add package System.Security.Cryptography.Xml --version 10.0.15
+dotnet add package System.Security.Cryptography.Pkcs --version 10.0.15
+dotnet add package System.Security.Cryptography.ProtectedData --version 10.0.15
+dotnet add package System.Configuration.ConfigurationManager --version 10.0.15
 
-dotnet add package System.Runtime.Caching --version 10.0.14
+dotnet add package System.Runtime.Caching --version 10.0.15
 
-dotnet add package System.DirectoryServices --version 10.0.14
-dotnet add package System.DirectoryServices.AccountManagement --version 10.0.14
+dotnet add package System.DirectoryServices --version 10.0.15
+dotnet add package System.DirectoryServices.AccountManagement --version 10.0.15
 
-dotnet add package System.ServiceModel.Syndication --version 10.0.14
+dotnet add package System.ServiceModel.Syndication --version 10.0.15
 
-dotnet add package Microsoft.Extensions.Caching.Memory --version 10.0.14
-dotnet add package Microsoft.Extensions.Caching.Abstractions --version 10.0.14
+dotnet add package Microsoft.Extensions.Caching.Memory --version 10.0.15
+dotnet add package Microsoft.Extensions.Caching.Abstractions --version 10.0.15
 
-dotnet add package Microsoft.Win32.SystemEvents --version 10.0.14
+dotnet add package Microsoft.Win32.SystemEvents --version 10.0.15
 
 dotnet add package System.ServiceModel.Primitives --version 10.1.0
 dotnet add package System.ServiceModel.Http --version 10.1.0
@@ -124,7 +124,7 @@ dotnet add package System.ServiceModel.NetTcp --version 10.1.0
 dotnet add package System.ServiceModel.Federation --version 10.1.0
 dotnet add package System.Web.Services.Description --version 10.1.0
 
-dotnet add package System.CommandLine --version 2.0.14
+dotnet add package System.CommandLine --version 2.0.15
 
 dotnet add package Duende.IdentityModel.OidcClient --version 7.1.1
 
@@ -147,6 +147,7 @@ dotnet add package Mono.Cecil --version 0.11.6
 dotnet add package Npgsql --version 10.0.3
 
 dotnet add package Tmds.DBus --version 0.95.2
+dotnet add package Tmds.DBus.Protocol --version 0.95.2
 
 dotnet add package DnsClient --version 1.8.0
 
