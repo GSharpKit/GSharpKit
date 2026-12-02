@@ -3,7 +3,7 @@
 %define libdir /lib
 
 Name:           GtkSharp
-Version:        3.24.24.49
+Version:        3.24.24.50
 Release:        1%{?dist}
 Summary:        GTK+ and GNOME bindings for Mono
 
