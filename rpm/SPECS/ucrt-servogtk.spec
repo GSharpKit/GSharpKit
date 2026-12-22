@@ -4,7 +4,7 @@
 
 %global debug_package %{nil}
 
-%define version 0.7.0
+%define version 0.9.0
 
 Name:           ucrt-servogtk
 License:        Mozilla Public License Version 2.0
@@ -73,6 +73,7 @@ rm -rf %{buildroot}
 %{ucrt64_includedir}/servogtk3/servo-webview.h
 %{ucrt64_includedir}/servogtk3/servo-gtk-pdf-server.h
 %{ucrt64_includedir}/servogtk3/servo-pdf-server.h
+%{ucrt64_includedir}/servogtk3/servo-gtk-permission-request.h
 %{ucrt64_libdir}/pkgconfig/servogtk3.pc
 
 %{ucrt64_bindir}/libservogtk4.dll
@@ -82,6 +83,7 @@ rm -rf %{buildroot}
 %{ucrt64_includedir}/servogtk4/servo-webview.h
 %{ucrt64_includedir}/servogtk4/servo-gtk-pdf-server.h
 %{ucrt64_includedir}/servogtk4/servo-pdf-server.h
+%{ucrt64_includedir}/servogtk4/servo-gtk-permission-request.h
 %{ucrt64_libdir}/pkgconfig/servogtk4.pc
 
 %{ucrt64_datadir}/servogtk/*

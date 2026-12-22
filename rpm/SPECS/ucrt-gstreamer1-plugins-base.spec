@@ -29,6 +29,7 @@ BuildRequires:  ucrt64-gstreamer1 >= %{version}
 BuildRequires:  ucrt64-libogg >= 1.0
 BuildRequires:  ucrt64-libvorbis >= 1.0
 BuildRequires:  ucrt64-libtheora
+BuildRequires:  ucrt64-opus
 BuildRequires:  ucrt64-orc
 BuildRequires:  ucrt64-gtk3
 BuildRequires:  ucrt64-pango

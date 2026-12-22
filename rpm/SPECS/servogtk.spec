@@ -3,7 +3,7 @@
 Name:           servogtk
 License:        Mozilla Public License Version 2.0
 Group:          System Environment/Base 
-Version:        0.7.0
+Version:        0.9.0
 Release:        1%{?dist}
 Url:		https://github.com/GSharpKit/servo-gtk
 Summary:        Servo Gtk3/4
@@ -49,6 +49,7 @@ rm -rf %{buildroot}
 %{_includedir}/servogtk3/servo-webview.h
 %{_includedir}/servogtk3/servo-gtk-pdf-server.h
 %{_includedir}/servogtk3/servo-pdf-server.h
+%{_includedir}/servogtk3/servo-gtk-permission-request.h
 %{_datadir}/gir-1.0/ServoGtk-3.0.gir
 %{_libdir}/girepository-1.0/ServoGtk-3.0.typelib
 /usr/lib64/pkgconfig/servogtk3.pc
@@ -60,6 +61,7 @@ rm -rf %{buildroot}
 %{_includedir}/servogtk4/servo-webview.h
 %{_includedir}/servogtk4/servo-gtk-pdf-server.h
 %{_includedir}/servogtk4/servo-pdf-server.h
+%{_includedir}/servogtk4/servo-gtk-permission-request.h
 %{_datadir}/gir-1.0/ServoGtk-4.0.gir
 %{_libdir}/girepository-1.0/ServoGtk-4.0.typelib
 /usr/lib64/pkgconfig/servogtk4.pc

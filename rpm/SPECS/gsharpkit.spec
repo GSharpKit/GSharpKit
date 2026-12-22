@@ -60,12 +60,13 @@
 %define LIBSOUP_VERSION 2.70.0
 %define WEBKITGTK3_VERSION 2.4.11
 
-%define SERVOGTK_VERSION 0.7.0
+%define SERVOGTK_VERSION 0.9.0
 
 %define HUNSPELL_VERSION 1.7.0
 %define ENCHANT_VERSION 1.6.0
 
 %define LIBOGG_VERSION 1.3.3
+%define OPUS_VERSION 1.6
 %define LIBVORBIS_VERSION 1.3.6
 %define LIBWEBP_VERSION 1.1.0
 %define GSTREAMER1_VERSION 1.26.3
@@ -88,7 +89,7 @@
 %define DOTNET_VERSION 10.0
 
 %define major_version 44
-%define minor_version 5
+%define minor_version 6
 
 %define linux_prefix /usr/lib64
 %define mingw64_prefix /usr/x86_64-w64-mingw32/sys-root/mingw/bin
@@ -162,6 +163,7 @@ Requires:		servogtk >= %{SERVOGTK_VERSION}
 #Requires:		libgphoto2 >= %{LIBGPHOTO2_VERSION}
 
 Requires:		libogg => %{LIBOGG_VERSION}
+Requires:		opus => %{OPUS_VERSION}
 Requires:		libvorbis => %{LIBVORBIS_VERSION}
 Requires:		libwebp => %{LIBWEBP_VERSION}
 Requires:		gstreamer1 => %{GSTREAMER1_VERSION}
@@ -255,6 +257,7 @@ Requires:               ucrt64-enchant >= %{ENCHANT_VERSION}
 Requires:		ucrt64-gtksourceview4 >= %{GTK_SOURCE_VIEW_VERSION}
 
 Requires:               ucrt64-libogg >= %{LIBOGG_VERSION}
+Requires:		ucrt64-opus => %{OPUS_VERSION}
 Requires:               ucrt64-libvorbis >= %{LIBVORBIS_VERSION}
 Requires:               ucrt64-libwebp >= %{LIBWEBP_VERSION}
 Requires:               ucrt64-gstreamer1 >= %{GSTREAMER1_VERSION}

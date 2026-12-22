@@ -55,7 +55,7 @@ BuildRequires:  ucrt64-nettle
 #BuildRequires:  ucrt64-openexr
 #BuildRequires:  ucrt64-openal-soft
 #BuildRequires:  ucrt64-openjpeg2
-#BuildRequires:  ucrt64-opus
+BuildRequires:  ucrt64-opus
 BuildRequires:  ucrt64-orc
 BuildRequires:  ucrt64-openssl
 BuildRequires:  ucrt64-wavpack
@@ -284,6 +284,7 @@ rm -f %{buildroot}%{ucrt64_libdir}/gstreamer-%{api_version}/*.dll.a
 %{ucrt64_libdir}/gstreamer-%{api_version}/libgstcodectimestamper.dll
 %{ucrt64_libdir}/gstreamer-%{api_version}/libgstqsv.dll
 %{ucrt64_libdir}/gstreamer-%{api_version}/libgstwin32ipc.dll
+%{ucrt64_libdir}/gstreamer-%{api_version}/libgstopusparse.dll
 
 # plugin helper library headers
 %{ucrt64_includedir}/gstreamer-%{api_version}/gst/analytics/
